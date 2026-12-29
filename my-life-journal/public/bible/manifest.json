@@ -1,0 +1,68 @@
+{
+ "kjv": {
+  "books": 66,
+  "chapters": 1189,
+  "verses": 31102,
+  "omitted": []
+ },
+ "bsb": {
+  "books": 66,
+  "chapters": 1189,
+  "verses": 31102,
+  "omitted": [
+   "MAT 17:21",
+   "MAT 18:11",
+   "MAT 23:14",
+   "MRK 7:16",
+   "MRK 9:44",
+   "MRK 9:46",
+   "MRK 11:26",
+   "MRK 15:28",
+   "LUK 17:36",
+   "LUK 23:17",
+   "JHN 5:4",
+   "ACT 8:37",
+   "ACT 15:34",
+   "ACT 24:7",
+   "ACT 28:29",
+   "ROM 16:24"
+  ]
+ },
+ "web": {
+  "books": 66,
+  "chapters": 1189,
+  "verses": 31105,
+  "omitted": [
+   "LUK 17:36",
+   "ACT 8:37",
+   "ACT 15:34",
+   "ACT 24:7",
+   "ROM 16:25",
+   "ROM 16:26",
+   "ROM 16:27"
+  ]
+ },
+ "asv": {
+  "books": 66,
+  "chapters": 1189,
+  "verses": 31102,
+  "omitted": [
+   "MAT 17:21",
+   "MAT 18:11",
+   "MAT 23:14",
+   "MRK 7:16",
+   "MRK 9:44",
+   "MRK 9:46",
+   "MRK 11:26",
+   "MRK 15:28",
+   "LUK 17:36",
+   "LUK 23:17",
+   "JHN 5:4",
+   "ACT 8:37",
+   "ACT 15:34",
+   "ACT 24:7",
+   "ACT 28:29",
+   "ROM 16:24"
+  ]
+ }
+}

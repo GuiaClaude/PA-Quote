@@ -1,0 +1,22 @@
+{
+  "id": "/",
+  "name": "MY LIFE JOURNAL",
+  "short_name": "Life Journal",
+  "description": "A Guided Journey to Growing Deeper in Your Christian Faith",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4fafe",
+  "theme_color": "#f4fafe",
+  "categories": ["lifestyle", "books", "education"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Today’s devotional", "url": "/journal/entry?type=soap&new=1" },
+    { "name": "Bible", "url": "/bible" },
+    { "name": "Prayer list", "url": "/prayer" }
+  ]
+}

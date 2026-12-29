@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Figtree Variable", system-ui, sans-serif;
+  --font-serif: "Literata Variable", Georgia, serif;
+  --color-sky: #87ceeb;
+  --color-powder: #dceff9;
+  --color-mist: #f4fafe;
+  --color-navy: #123b5d;
+  --color-ink: #2b4256;
+  --color-blue: #1f6b96;
+  --color-silver: #b8c9d4;
+  --color-line: #dbe6ed;
+  --color-quiet: #566d7f;
+  --color-danger: #a3323a;
+  --shadow-card: 0 1px 2px rgb(18 59 93 / 0.04), 0 6px 20px rgb(18 59 93 / 0.05);
+  --shadow-pop: 0 10px 40px rgb(18 59 93 / 0.16);
+}
+
+@layer base {
+  html { color: var(--color-ink); background: var(--color-mist); -webkit-tap-highlight-color: transparent; }
+  body { font-family: var(--font-sans); min-height: 100dvh; font-size: 1rem; line-height: 1.55; overflow-wrap: break-word; }
+  h1, h2, h3 { color: var(--color-navy); font-weight: 700; line-height: 1.2; text-wrap: balance; }
+  button, [role="button"], select, summary { cursor: pointer; }
+  [data-v], input, textarea, .ProseMirror { scroll-margin-top: 5rem; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 3px solid var(--color-blue); outline-offset: 2px; border-radius: 6px; }
+  input, textarea, select { font: inherit; color: inherit; }
+  ::placeholder { color: #6b8193; opacity: 1; }
+  dialog { color: inherit; }
+  dialog::backdrop { background: rgb(18 59 93 / 0.35); }
+}
+
+/* ---- notebook paper: text sits on a 32px rhythm so the rules line up ---- */
+.paper {
+  --rule: 32px;
+  font-family: var(--font-serif);
+  font-size: 17px;
+  line-height: var(--rule);
+  background-image: linear-gradient(to bottom, transparent calc(var(--rule) - 1px), #d3e2ec calc(var(--rule) - 1px));
+  background-size: 100% var(--rule);
+}
+.paper .ProseMirror { outline: none; min-height: inherit; caret-color: var(--color-blue); }
+.paper .ProseMirror p { margin: 0; min-height: var(--rule); }
+.paper .ProseMirror h2 { font: 700 21px / var(--rule) var(--font-sans); }
+.paper .ProseMirror h3 { font: 700 18px / var(--rule) var(--font-sans); color: var(--color-blue); }
+.paper .ProseMirror ul { list-style: disc; padding-left: 1.4em; }
+.paper .ProseMirror ol { list-style: decimal; padding-left: 1.6em; }
+.paper .ProseMirror blockquote { border-left: 3px solid var(--color-sky); padding-left: 14px; font-style: italic; }
+.paper .ProseMirror mark { background: #fdeeb5; color: inherit; border-radius: 3px; }
+.paper .ProseMirror a { color: var(--color-blue); text-decoration: underline; }
+.paper .ProseMirror hr { border: 0; height: var(--rule); position: relative; }
+.paper .ProseMirror hr::after { content: ""; position: absolute; inset: 14px 30% auto; border-top: 2px solid var(--color-silver); }
+.paper .ProseMirror p.is-editor-empty:first-child::before { content: attr(data-placeholder); float: left; height: 0; pointer-events: none; color: #6b8193; font-style: italic; }
+textarea.paper { display: block; width: 100%; resize: none; border: 0; background-attachment: local; field-sizing: content; }
+
+.hl-sky { background: #cdeafa; } .hl-gold { background: #fcedb8; } .hl-mint { background: #cfeedd; }
+.hl-rose { background: #fbd9de; } .hl-lilac { background: #e4dbf7; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .rise { animation: rise 0.35s ease-out both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(6px); } }
+}
+@media print { .no-print { display: none !important; } }
